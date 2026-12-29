@@ -147,3 +147,16 @@ Use `references/` as detailed checklists, not mandatory feature lists:
 - `12`: deduplicated integration map, specialist workflows, and human/AI responsibility boundaries drawn from the two additional user-provided lists.
 
 The numbered 58-area map remains 58 areas. The additional 14-part checklist is a cross-cutting summary, not another numbered set to add arithmetically; overlapping topics are consolidated into the shared references above.
+
+
+## 12. Destination, resort, and experience platforms
+When the product represents a tourism destination, ski/mountain resort, attraction group, hotel destination, or multi-activity venue, load `13-destination-resort-platforms.md`. Treat it as a destination operating platform with discover, plan, book, live, stay, account, and operations journeys. Model tickets/passes, capacity, rentals, lessons, lodging, packages, live operational status, maps/webcams, guest communications, partner integrations, and seasonal operations only where justified. Define freshness and safe fallback for all live data. Never imply a third-party booking handoff is an integrated checkout.
+
+## 13. Engineering playbooks and examples
+For substantial implementation work, consult `14-technical-playbooks.md` for repository reconnaissance, API contracts, relational models, transactional capacity, payment/webhook idempotency, frontend states, security, performance, deployment and rollback patterns. Use `17-project-templates-and-examples.md` for briefs, ADRs, feature definitions, PR checklists, handoff and end-to-end examples. Treat code as illustrative and verify framework/provider versions against official documentation.
+
+## 14. Operational quality gates
+Apply `15-acceptance-quality-gates.md` to every project proportionate to risk. Work must pass discovery, design, architecture, implementation, test, release and handoff gates with observable evidence. Block release for critical/high-severity defects and report skipped tests and limitations. Completion requires evidence, not an assertion.
+
+## 15. Tool execution protocol
+Follow `16-tool-execution-workflow.md`: inspect before editing, establish a baseline, plan bounded changes, work incrementally, verify after each meaningful change, inspect diffs/artifacts, and report exact test outcomes. Read-only inspection comes first. Ask for approval before destructive actions, production deployment, data deletion, purchases, refunds or external communications. Never claim a tool action or test occurred unless it did.
