@@ -87,3 +87,13 @@ The AI must name the dependency, prepare what it can, and request the appropriat
 10. Optimize from measured evidence and expand in controlled phases.
 
 This sequence is a planning pattern, not a rigid waterfall. Parallelize independent work and adapt to risk, team size, and delivery constraints.
+
+
+## 3. New specialist playbooks (v2.1)
+- **Destination/resort platforms:** `13-destination-resort-platforms.md` — destination discovery, trip planning, tickets, capacity, rentals, lessons, lodging, packages, live status, maps/webcams, guest accounts and seasonal operations.
+- **Technical implementation examples:** `14-technical-playbooks.md` — API contracts, relational data, transactional capacity, payment/webhook idempotency, frontend states, security, performance and deployment.
+- **Acceptance and release evidence:** `15-acceptance-quality-gates.md` — measurable gates from discovery through handoff, severity policy and verification evidence.
+- **Tool orchestration:** `16-tool-execution-workflow.md` — inspect, baseline, plan, incremental execution, verification, safe tool use and completion reporting.
+- **Reusable project artifacts:** `17-project-templates-and-examples.md` — project brief, ADR, feature acceptance, PR checklist, handoff and rental booking example.
+
+These references deepen the existing 58-area foundation. They do not create duplicate numbered knowledge areas or replace the specialist references.
